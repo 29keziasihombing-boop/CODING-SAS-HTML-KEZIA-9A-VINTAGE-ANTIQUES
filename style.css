@@ -1,0 +1,132 @@
+/* Palet Warna Vintage: */
+/* #F5F5DC - Beige Tua (Latar Belakang) */
+/* #8B4513 - Saddle Brown (Aksen Gelap) */
+/* #B8860B - Dark Goldenrod (Aksen Emas) */
+/* #A0522D - Sienna (Teks/Detail) */
+
+body {
+    font-family: 'League Spartan', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F5DC; /* Warna Krem/Beige Tua */
+    color: #4B382F; /* Cokelat Tua untuk Teks */
+    line-height: 1.6;
+}
+
+/* --- Header & Navigasi --- */
+header {
+    background-color: #8B4513; /* Cokelat Gelap */
+    color: #F5F5DC;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Bayangan Vintage */
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #F5F5DC;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #B8860B; /* Aksen Emas Tua saat Hover */
+}
+
+/* --- Main Content & Section --- */
+main {
+    padding: 20px;
+}
+
+section {
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+/* Section Hero */
+#hero {
+    text-align: center;
+    background-color: #E6E0C8; /* Krem Lebih Muda */
+    padding: 80px 20px;
+    border: 3px solid #8B4513; /* Border untuk nuansa frame tua */
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#hero h2 {
+    font-size: 2.1em;
+    color: #A0522D; /* Sienna */
+}
+
+/* Tombol */
+#tombol-jelajahi {
+    background-color: #A0522D; /* Sienna */
+    color: #F5F5DC;
+    border: 2px solid #8B4513;
+    padding: 10px 25px;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 2.1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#tombol-jelajahi:hover {
+    background-color: #8B4513; /* Cokelat Gelap saat Hover */
+    transform: translateY(-2px);
+}
+
+/* --- Koleksi (Grid) --- */
+.grid-koleksi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.item-vintage {
+    background-color: #FFFFFF;
+    border: 1px solid #D2B48C; /* Tan Tua */
+    padding: 15px;
+    border-radius: 3px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.item-vintage:hover {
+    transform: translateY(-5px);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.item-vintage img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #8B4513; /* Frame Gambar */
+}
+
+.harga {
+    color: #B8860B; /* Emas Tua untuk Harga */
+    font-weight: 700;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #4B382F; /* Cokelat Lebih Gelap */
+    color: #D2B48C; /* Tan Tua untuk Teks */
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
